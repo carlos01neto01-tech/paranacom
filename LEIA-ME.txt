@@ -1,0 +1,24 @@
+PARANÁCOM — PACOTE COM PLAYER AO VIVO
+
+1. Extraia todo o conteúdo deste ZIP.
+2. Mantenha index.html e a pasta assets juntos.
+3. Abra index.html no Chrome, Safari, Edge ou Firefox, com conexão à internet.
+   A prévia de arquivos do ChatGPT pode restringir o player externo.
+4. Se a incorporação não aparecer, use "Não carregou? Abrir transmissão".
+   Esse link abre o player oficial da TV Ingá.
+
+GITHUB PAGES
+Envie os arquivos extraídos para a raiz do repositório, substituindo os de mesmo nome.
+Não envie apenas o ZIP. Em Settings > Pages, mantenha main e /(root).
+O arquivo .nojekyll pode ficar oculto no computador; mantenha o que já criou no GitHub.
+Não é necessário apagar o repositório.
+
+O CSS e o JavaScript estão dentro de index.html. Imagens, fontes e a abertura estão em assets.
+O player de Maringá é o mesmo incorporado em https://tvinga.com.br/.
+A transmissão é um serviço online e não é um vídeo armazenado neste ZIP.
+Londrina, Mandaguari e Paranavaí aguardam seus endereços oficiais e aparecem como Em breve.
+O bloqueio de um player externo ou a espera do GitHub por um runner não se resolve com um ZIP maior.
+
+WhatsApp configurado: (44) 99165-5252.
+Fontes: a licença está em assets/fonts/OFL-Space-Grotesk.txt.
+Referências dos programas: assets/data/programas.json.
