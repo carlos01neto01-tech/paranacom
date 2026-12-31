@@ -1,0 +1,45 @@
+PARANÁCOM — SITE COMPLETO COM ENTRADA ANIMADA
+
+O QUE FOI ATUALIZADO
+- Abertura com o ícone 3D enviado e a animação original da marca.
+- Cena do ícone de aproximadamente 1,1 segundo, seguida da marca escrita.
+- Abertura em duas etapas com cerca de 2,3 segundos, mais a transição final.
+- Os quadros do vídeo do ícone foram preservados, sem redesenho e sem
+  recompressão. O fundo claro original foi mantido conforme solicitado.
+- A cena do ícone mantém o fundo claro original. A cena do texto tem fundo preto,
+  com a marca original em branco e laranja. A transição muda de uma cor para a outra.
+- Desktop e celular: ícone e marca centralizados, em cenas separadas.
+- Duas cenas rápidas: ícone sozinho, transição aos 50% da barra e marca escrita.
+- Indicador de carregamento, sem botão para pular a abertura.
+- Fundo mais rápido e entrada em cascata: título, descrição, botões e player.
+- Textos das demais seções revelados apenas com a rolagem, em sequência.
+- Roleta abre páginas próprias; o retorno preserva o ponto da página inicial.
+- Preferências de movimento reduzido e economia de dados são respeitadas.
+- A animação da primeira seção começa quando a abertura termina.
+- O player ao vivo e o restante do site continuam incluídos.
+
+COMO ATUALIZAR O SITE QUE JÁ ESTÁ PUBLICADO
+1. Extraia este ZIP no computador.
+2. No mesmo repositório paranacom, abra Code > Add file > Upload files.
+3. Envie index.html e a pasta assets, substituindo os arquivos correspondentes.
+   Envie o conteúdo extraído; não envie o ZIP fechado nem uma pasta externa
+   envolvendo index.html e assets.
+4. Mantenha .nojekyll na raiz. No Mac, Command + Shift + . mostra esse arquivo.
+5. Confirme em Commit changes e acompanhe a nova publicação em Actions.
+6. Preserve a configuração que já funcionou: main e /(root) em Settings > Pages.
+   Não apague o repositório.
+
+Endereço público:
+https://carlos01neto01-tech.github.io/paranacom/
+
+PARA REVER A ABERTURA
+Atualize a página. Ela toca uma vez a cada abertura da página, sem loop.
+Ao voltar pelo histórico do navegador, o site já aberto é preservado.
+Teste no navegador; a prévia de arquivos do ChatGPT pode limitar o player externo.
+
+ARQUIVOS
+CSS e JavaScript ficam incorporados em index.html.
+Imagens, fontes, vídeos e a marca animada estão em assets.
+WhatsApp: (44) 99165-5252.
+Maringá usa o player oficial da TV Ingá; as outras três cidades aguardam links.
+Licença das fontes: assets/fonts/OFL-Space-Grotesk.txt.
