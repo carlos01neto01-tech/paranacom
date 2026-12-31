@@ -1,0 +1,69 @@
+PARANÁCOM — PUBLICAÇÃO PELA RAIZ DO REPOSITÓRIO
+
+Este pacote contém o site completo: index.html, imagens, fontes,
+animação de abertura e integração com o player oficial da TV Ingá.
+
+POR QUE A PUBLICAÇÃO FALHOU
+O registro enviado mostrou:
+  Source: /github/workspace/./docs
+  No such file or directory @ dir_chdir0 - /github/workspace/docs
+
+A tentativa de publicação procurou o site dentro de uma pasta chamada
+docs. Neste pacote, index.html e assets ficam na raiz do repositório.
+É necessário fazer a configuração do Pages corresponder a essa posição.
+Reenviar os mesmos arquivos sem ajustar a pasta de origem mantém a falha.
+
+COMO PUBLICAR
+1. Extraia este ZIP no computador.
+2. Abra https://github.com/carlos01neto01-tech/paranacom
+3. Na aba Code, escolha Add file > Upload files.
+4. Envie index.html, a pasta assets e .nojekyll para a raiz do repositório.
+   Envie os arquivos extraídos; não envie o próprio ZIP nem uma pasta
+   externa contendo todo o projeto. Substitua os arquivos de mesmo nome.
+5. Confirme em Commit changes. Não apague o repositório.
+6. Abra Settings > Pages:
+   https://github.com/carlos01neto01-tech/paranacom/settings/pages
+7. Em Build and deployment, use:
+   Source: Deploy from a branch
+   Branch: main
+   Pasta: /(root)
+   Clique em Save.
+8. Acompanhe a nova execução em Actions. Confirme que as etapas de
+   build e deploy terminaram com sucesso. Depois abra:
+   https://carlos01neto01-tech.github.io/paranacom/
+
+ARQUIVO .nojekyll NO MAC
+O arquivo .nojekyll já está neste ZIP e pode ficar oculto no Finder.
+Command + Shift + . mostra os arquivos ocultos.
+Se ele não aparecer no GitHub, use Add file > Create new file,
+digite .nojekyll como nome e # Site estatico como conteúdo e salve.
+Esse marcador informa que o site já está pronto para publicação.
+A escolha de /(root) continua necessária.
+
+COMO LER O ANDAMENTO
+- Queued / Waiting for a runner: a execução ainda espera um computador
+  do GitHub para começar. Uma demora nessa fila é uma questão separada.
+- In progress: o GitHub está executando as etapas.
+- Failure / marca vermelha: uma etapa falhou; abra o registro dessa etapa.
+- Success / marca verde na execução completa: a publicação terminou.
+  Abra também o endereço público para confirmar o que está disponível.
+
+Cancelar uma execução interrompe aquela tentativa de publicação.
+Isso não apaga os arquivos nem os commits do repositório.
+
+SOBRE A TRANSMISSÃO
+Maringá usa o player oficial incorporado em https://tvinga.com.br/.
+A transmissão depende de internet e do serviço externo; ela não está
+armazenada como um vídeo no ZIP. A prévia de arquivos do ChatGPT pode
+restringir o player. Teste o site publicado ou abra em um navegador.
+O link Não carregou? Abrir transmissão abre o player oficial diretamente.
+Londrina, Mandaguari e Paranavaí aguardam seus links oficiais e aparecem
+como Em breve.
+
+WhatsApp configurado: (44) 99165-5252.
+CSS e JavaScript estão dentro de index.html.
+Licença das fontes: assets/fonts/OFL-Space-Grotesk.txt.
+Referências dos programas: assets/data/programas.json.
+
+Documentação oficial sobre a pasta de origem e o erro de /docs ausente:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
